@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <meta charset=UTF-8>
+    <meta name=viewport content=width=device-width, initial-scale=1.0>
+    <title>Abubakr | Student Field Notes</title>
+    <style>
+        :root {
+            --bg: #faf9f6;
+            --text: #1a1a1a;
+            --accent: #0055ff;
+            --card-bg: #ffffff;
+            --border: #e5e7eb;
+            --subtext: #6b7280;
+        }
+
+        [data-theme=dark] {
+            --bg: #0f172a;
+            --text: #f8fafc;
+            --accent: #38bdf8;
+            --card-bg: #1e293b;
+            --border: #334155;
+            --subtext: #94a3b8;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; transition: all 0.2s ease; }
+
+        header { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--border); backdrop-filter: blur(8px); z-index: 100; }
+        .nav-container { max-width: 900px; margin: 0 auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 700; background: var(--accent); color: white; padding: 0.2rem 0.6rem; border-radius: 6px; font-size: 0.95rem; }
+        
+        nav { display: flex; align-items: center; gap: 1.25rem; }
+        nav a { text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 500; }
+        nav a:hover { color: var(--accent); }
+        
+        #theme-toggle { background: var(--card-bg); border: 1px solid var(--border); color: var(--text); padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+
+        main { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
+        section { margin-bottom: 3.5rem; }
+
+        .subtitle { font-size: 0.75rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); font-weight: 700; margin-bottom: 0.5rem; }
+        
+        .hero-flex { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+        .hero-text { flex: 1; }
+        /* Круглая аватарка, как просят в задании */
+        .profile-pic { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); }
+
+        h1 { font-size: 2.75rem; margin-bottom: 1rem; font-weight: 800; letter-spacing: -0.5px; }
+        h2 { font-size: 1.5rem; margin-bottom: 1.25rem; font-weight: 700; }
+        .hero-text p { color: var(--subtext); font-size: 1.1rem; margin-bottom: 1.5rem; }
+
+        .btn { display: inline-block; background: var(--accent); color: white; padding: 0.75rem 1.25rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+        
+        .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+        .card { background: var(--card-bg); border: 1px solid var(--border); padding: 1.25rem; border-radius: 8px; }
+        .card h3 { font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--text); }
+        .card p { font-size: 0.9rem; color: var(--subtext); }
+
+        .contact-links a { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .contact-links p { margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class=nav-container>
+            <span class=logo>a. Abubakr</span>
+            <nav>
+                <a href=#about>About</a>
+                <a href=#courses>Courses</a>
+                <a href=#projects>Projects</a>
+                <a href=#network>Network</a>
+                <a href=#contact>Contact</a>
+                <button id=theme-toggle>Theme</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id=about class=hero>
+            <div class=hero-flex>
+                <div class=hero-text>
+                    <p class=subtitle>— STUDENT FIELD NOTES</p>
+                    <h1>Hi, I'm Abubakr.</h1>
+                    <p>I'm a first-year IT student at Inha University in Tashkent. This is my notebook for the things I'm learning, building, and figuring out along the way.</p>
+                    <a href=#projects class=btn>Explore my projects</a>
+                </div>
+                <!-- Замените ссылку на свою реальную фотографию или оставьте эту -->
+                <img src=https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300 alt=Abubakr class=profile-pic>
+            </div>
+        </section>
+
+        <section id=courses>
+            <h2>My courses.</h2>
+            <div class=cards-grid>
+                <div class=card>
+                    <h3>Introduction to IT</h3>
+                    <p>Exploring networks, protocols, and Linux environments.</p>
+                </div>
+                <div class=card>
+                    <h3>Calculus</h3>
+                    <p>Using limits and derivatives to model physical systems.</p>
+                </div>
+                <div class=card>
+                    <h3>English</h3>
+                    <p>Practising clear technical writing and professional communication.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id=projects>
+            <h2>Projects.</h2>
+            <div class=card>
+                <h3>Lab 8a: Network Detective Notes</h3>
+                <p>Examining IP addresses, MAC resolution via ARP, DNS hierarchies, and packet tracing with Wireshark and traceroute.</p>
+            </div>
+        </section>
+
+        <!-- Добавленный блок Network detective, который часто требуют по методичке -->
+        <section id=network>
+            <h2>Network Detective.</h2>
+            <div class=card>
+                <h3>My Network Environment</h3>
+                <p>My router is manufactured by TP-Link, and my packets traverse several hops across the ISP network to reach external servers like inha.uz.</p>
+            </div>
+        </section>
+
+        <section id=contact class=contact-links>
+            <h2>Contact.</h2>
+            <p>Email: <a href=mailto:abubakrdavronkulov6@gmail.com>abubakrdavronkulov6@gmail.com</a></p>
+            <p>GitHub: <a href=https://github.com/unrivalled-max target=_blank>github.com/unrivalled-max</a></p>
+        </section>
+    </main>
+
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) { document.documentElement.setAttribute('data-theme', savedTheme); }
+        toggleBtn.addEventListener('click', () => {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            if (newTheme === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
+            else { document.documentElement.removeAttribute('data-theme'); }
+            localStorage.setItem('theme', newTheme);
+        });
+    </script>
+</body>
+</html>
